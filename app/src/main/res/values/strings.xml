@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Playbot</string>
+    <string name="accessibility_description">Экспериментальная отправка касаний Playbot. Сервис включается вручную в настройках Android.</string>
+</resources>
